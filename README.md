@@ -1,0 +1,2 @@
+# Kurodenwa_Hard
+黒電話をRaspnerryPiで扱えるようにするHat
