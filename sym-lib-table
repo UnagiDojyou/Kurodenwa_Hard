@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "MAU109") (type "KiCad") (uri "${KIPRJMOD}/LIB/MAU109/MAU109.kicad_sym") (options "") (descr ""))
+)
